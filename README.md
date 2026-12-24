@@ -1,0 +1,33 @@
+# Alex in the Woods
+
+A short, slightly odd story game about a man, a forest and some mushrooms he should have left alone. It plays in a web browser, on a computer or a phone.
+
+This is part one: the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp and the woods between them.
+
+## How to play
+
+| | Computer | Phone |
+|---|---|---|
+| Walk | Arrow keys, or click the ground | Hold the arrows, or tap the ground |
+| Look at something | E, or click it | Tap it |
+| Move a conversation on | Space, Enter, or click anywhere | Tap anywhere |
+
+The game saves by itself in your browser.
+
+## Put it online with GitHub Pages
+
+1. Upload `index.html`, `apple-touch-icon.png` and this file to the repository, all in the same place.
+2. Open **Settings**, then **Pages**.
+3. Under **Branch**, choose `main` and press **Save**.
+
+There is nothing to install or build. `apple-touch-icon.png` is the picture a phone uses when you add the game to your home screen.
+
+## Change the portfolio link
+
+"Back to the portfolio" goes one level up from the game. For example, a game at `yourname.github.io/alex-in-the-woods/` goes back to `yourname.github.io/`.
+
+If your portfolio is somewhere else, find this line near the top of `index.html` and put your address between the quotes:
+
+```html
+<meta name="portfolio" content="../">
+```
