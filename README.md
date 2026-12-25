@@ -2,7 +2,7 @@
 
 A short, slightly odd story game about a man, a forest and some mushrooms he should have left alone. It plays in a web browser, on a computer or a phone.
 
-This is part one: the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp and the woods between them.
+This is part one: the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp, the Jetty and the woods between them.
 
 ## How to play
 
@@ -12,11 +12,11 @@ This is part one: the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curio
 | Look at something | E, or click it | Tap it |
 | Move a conversation on | Space, Enter, or click anywhere | Tap anywhere |
 
-The game saves by itself in your browser.
+The game saves by itself in your browser. Music starts with the game, and the Sound button turns it off.
 
 ## Put it online with GitHub Pages
 
-1. Upload `index.html`, `apple-touch-icon.png` and this file to the repository, all in the same place.
+1. Upload `index.html`, `apple-touch-icon.png`, `woodland.mp3`, `shadow.mp3` and this file to the repository, all in the same place.
 2. Open **Settings**, then **Pages**.
 3. Under **Branch**, choose `main` and press **Save**.
 
