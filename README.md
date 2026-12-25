@@ -2,7 +2,7 @@
 
 A short, slightly odd story game about a man, a forest and some mushrooms he should have left alone. It plays in a web browser, on a computer or a phone.
 
-This is part one: the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp, the Jetty and the woods between them.
+The woods are still growing. So far you can explore the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp, the Jetty and the woods between them. More places are on the way.
 
 ## How to play
 
