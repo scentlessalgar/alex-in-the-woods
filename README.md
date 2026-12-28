@@ -2,7 +2,7 @@
 
 A short, slightly odd story game about a man, a forest and some mushrooms he should have left alone. It plays in a web browser, on a computer or a phone.
 
-The woods are still growing. So far you can explore the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp, the Jetty, Stony Cleft, the Old Stone Bridge, the Fortress on the Hill, the Crumbling Tower, the Travelling Circus, the Quicksand and the woods between them. More places are on the way.
+You can explore the Clearing, the Mushroom Patch, the Inn, Jan's Shop of Curiosities, the Hunter's Camp, the Jetty, Stony Cleft, the Old Stone Bridge, the Fortress on the Hill, the Crumbling Tower, the Travelling Circus, the Quicksand, the Mage's Caravan, the woods between them and the Edge of Darkness, where the story ends.
 
 ## How to play
 
